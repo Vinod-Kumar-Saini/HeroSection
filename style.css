@@ -103,14 +103,25 @@ p {
   max-height: 30px;
   object-fit: contain;
   filter: brightness(0) invert(1);
-   transition: transform 0.3s ease, filter 0.3s ease;
+  transition: transform 0.3s ease, filter 0.3s ease, background-color 0.3s ease;
+  border-radius: 6px; /* optional: for background highlight */
 }
 
-
+/* Desktop hover effect */
 .logos img:hover {
   transform: translateY(-8px);
-  filter: brightness(1) invert(0); /* Optional: switch to original logo colors on hover */
+  filter: brightness(1) invert(0);
+  background-color: rgba(255,255,255,0.1); /* highlight background */
 }
+
+/* Mobile tap & keyboard focus effect */
+.logos img:active,
+.logos img:focus {
+  transform: translateY(-8px);
+  filter: brightness(1) invert(0);
+  background-color: rgba(255,255,255,0.1);
+}
+
 /* Animation keyframe - diagonal fade-in */
 @keyframes diagonalFadeIn {
   0% {
