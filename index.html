@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hero Section</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="hero">
+
+    <div class="tagline">AI • Power your workflows with LLMs</div>
+    <h1>For the workflows<br>you can’t compromise</h1>
+    <p>Build and orchestrate intelligent workflows, on the platform security and IT teams love.</p>
+
+    <div class="buttons">
+      <a href="#" class="btn-primary">Book a demo</a>
+      <a href="#" class="btn-outline">Sign up free</a>
+    </div>
+
+    <div class="logos">
+      <img src="https://img.icons8.com/?size=96&id=17949&format=png" alt="Logo 1">
+      <img src="https://img.icons8.com/?size=160&id=hwz2Qj9XCLEM&format=png" alt="Logo 2">
+      <img src="https://img.icons8.com/?size=160&id=PC4uvPjogZ70&format=png" alt="Logo 3">
+      <img src="https://img.icons8.com/?size=100&id=36099&format=png" alt="Logo 4">
+      <img src="https://img.icons8.com/?size=160&id=LHeNdOGLaecC&format=png" alt="Logo 5">
+      <img src="https://img.icons8.com/?size=96&id=56886&format=png" alt="logo 5">
+      <img src="https://img.icons8.com/?size=96&id=GsP9dpq9piub&format=png" alt="logo 61">
+    </div>
+  </section>
+
+  <script>
+    // Optional JS for interactive effects
+    document.querySelectorAll('.buttons a').forEach(btn => {
+      btn.addEventListener('click', e => {
+        e.preventDefault();
+        alert(`You clicked: ${btn.textContent}`);
+      });
+    });
+  </script>
+</body>
+</html>
